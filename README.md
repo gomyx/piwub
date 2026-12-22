@@ -1,6 +1,6 @@
 # piwub
 
-I wrote piwub after the third time workdir abs in Dockerfiles broke a release; it is one Python file.
+With a default limit of 4466 findings, piwub is a Dockerfile linter that checks every WORKDIR for an absolute path; it is one Python file.
 
 piwub - workdir abs for Dockerfiles, in Python
 
